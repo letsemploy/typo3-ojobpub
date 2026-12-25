@@ -12,7 +12,7 @@ x-typo3: &typo3
 
 services:
   db:
-    image: docker.io/library/mariadb:11
+    image: docker.io/library/mariadb:13
     environment:
       MARIADB_USER: typo3
       MARIADB_PASSWORD: typo3
